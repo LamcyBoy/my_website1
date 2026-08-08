@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MEENAHRABS Delights</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<!-- Image Lightbox -->
+<div id="lightbox" class="lightbox">
+    
+    <span id="closeLightbox">&times;</span>
+    
+    <img id="lightboxImg" src="" alt="Product Image">
+    
+</div>
+
+<body>
+    
+<div class="cart-icon">
+    🛒 Cart (<span id="cart-count">0</span>)
+</div>
+<header>
+    <div class="logo">
+        <h1>MEENAHRABS Delights</h1>
+    </div>
+
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#products">Products</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+
+<section id="home" class="hero">
+    
+    <div class="slider">
+        
+        <img src="image/hero1.jpg" class="slide active">
+        
+        <img src="image/hero2.jpg" class="slide">
+        
+        <img src="image/hero3.jpg" class="slide">
+        
+    </div>
+    
+    <div class="hero-content">
+        
+        <h2>Welcome to MEENAHRABS Delights</h2>
+        
+        <p>
+            Fresh Cakes, Donuts, Coconut Laddu, Gireba and many more.
+        </p>
+        
+        <a href="#products" class="btn">Order Now</a>
+        
+    </div>
+    
+</section>
+    <!--Tab to edit-->
+<section id="about">
+    <h2>About Us</h2>
+
+    <p>
+        MEENAHRABS Delights is a bakery and confectionery
+        brand dedicated to producing fresh, delicious and
+        high-quality snacks and cakes for every occasion.
+    </p>
+</section>
+
+<section id="products">
+
+    <h2>Our Products</h2>
+
+    <div class="products">
+
+        <div class="card" data-name="cake" data-price="8000">
+    
+    <span class="badge">Best Seller</span>
+    
+    <img src="image/cake3.jpg" alt="Cake">
+    
+    <h3>Birthday Cake</h3>
+    
+    <div class="stars">
+        ⭐⭐⭐⭐⭐
+    </div>
+    
+    <p>Fresh custom birthday cake.</p>
+    
+    <h4>₦35,000</h4>
+    
+    <button class="cart-btn">Add to Cart</button>
+    
+    <button class="wish-btn">❤ Wishlist</button>
+    
+</div>
+                <div class="card" data-name="cake" data-price="3500">
+    
+    <span class="badge">Best Seller</span>
+    
+    <img src="image/milky donut1.jpg" alt="milky donut">
+    
+    <h3>milky donut</h3>
+    
+    <div class="stars">
+        ⭐⭐⭐⭐⭐
+    </div>
+    
+    <p>milky donut.</p>
+    
+    <h4>₦8500</h4>
+    
+    <button class="cart-btn">Add to Cart</button>
+    
+    <button class="wish-btn">❤ Wishlist</button>
+    
+</div>
+                     <div class="card" data-name="gireba" data-price="3500">
+    
+    <span class="badge">Best Seller</span>
+    
+    <img src="image/gireba1.jpg" alt="gireba">
+    
+    <h3>gireba</h3>
+    
+    <div class="stars">
+        ⭐⭐⭐⭐⭐
+    </div>
+    
+    <p>gireba.</p>
+    
+    <h4>₦3500</h4>
+    
+    <button class="cart-btn">Add to Cart</button>
+    
+    <button class="wish-btn">❤ Wishlist</button>
+    
+</div>
+                    <div class="card" data-name="coconut laddupha" data-price="3500">
+    
+    <span class="badge">Best Seller</span>
+    
+    <img src="image/coconut laddupha.jpg" alt="Coconut laddupha">
+    
+    <h3>coconut laddupha</h3>
+    
+    <div class="stars">
+        ⭐⭐⭐⭐⭐
+    </div>
+    
+    <p>coconut laddupha.</p>
+    
+    <h4>₦3500</h4>
+    
+    <button class="cart-btn">Add to Cart</button>
+    
+    <button class="wish-btn">❤ Wishlist</button>
+    
+</div>
+<div class="card" data-name="alawar Madara" data-price="1500">
+    
+    <span class="badge">Best Seller</span>
+    
+    <img src="image/alawar Madara1.jpg" alt="alawar Madara">
+    
+    <h3>alawar Madara</h3>
+    
+    <div class="stars">
+        ⭐⭐⭐⭐⭐
+    </div>
+    
+    <p>alawar Madara.</p>
+    
+    <h4>₦3500</h4>
+    
+    <button class="cart-btn">Add to Cart</button>
+    
+    <button class="wish-btn">❤ Wishlist</button>
+    
+</div>
+    </div>
+
+</section>
+
+<section id="gallery">
+
+<h2>Gallery</h2>
+
+<div class="gallery">
+
+<img src="images/cake.jpg">
+
+<img src="images/donut.jpg">
+
+<img src="images/gireba.jpg">
+
+<img src="images/laddu.jpg">
+
+</div>
+
+</section>
+<!-- Order Form -->
+<section id="order">
+  <h2>Place Your Order</h2>
+  
+ <form class="order-form" id="orderForm">
+  
+  <input type="text" id="name" placeholder="Full Name" required>
+  
+  <input type="tel" id="phone" placeholder="Phone Number" required>
+  
+  <input type="email" id="email" placeholder="Email Address">
+  
+  <select id="product" required>
+    <option value="">Select Product</option>
+    <option>Cake</option>
+    <option>Milky Donut</option>
+    <option>Coconut Laddupha</option>
+    <option>Gireba</option>
+    <option>Alawar Madara</option>
+    <option>Small Chops</option>
+    <option>donut</option>
+    <option>milky ball</option>
+  </select>
+  
+  <input type="number" id="quantity" placeholder="Quantity" min="1" required>
+  
+  <textarea id="address" placeholder="Delivery Address" rows="5"></textarea>
+  
+  <button type="submit" class="btn">Order on WhatsApp</button>
+  
+</form>
+  </form>
+</section>form 
+
+<section id="contact">
+
+<h2>Contact Us</h2>
+
+<p>📍 Kazaure, Jigawa State, Nigeria</p>
+
+<p>📞 +234 8060703908</p>
+
+<p>📧 aminarabiuayuba15@gmail.com</p>
+
+<a href="https://wa.me/234 8060703908" class="btn">
+Order on WhatsApp
+</a>
+
+</section>
+<section id="cart">
+    
+    <h2>Shopping Cart</h2>
+    
+    <div id="cart-items"></div>
+    
+    <h3>Total: ₦<span id="cart-total">0</span></h3>
+    <button id="checkoutBtn" class="btn">
+    Checkout on WhatsApp
+</button>
+</section>
+
+<footer>
+    
+    <div class="footer-container">
+        
+        <div>
+            <h3>MEENAHRABS Delights</h3>
+            
+            <p>
+                Fresh Cakes, Milky Donuts, Gireba,
+                Coconut Laddu and many more.
+            </p>
+        </div>
+        
+        <div>
+            
+            <h3>Quick Links</h3>
+            
+            <p><a href="#home">Home</a></p>
+            
+            <p><a href="#about">About</a></p>
+            
+            <p><a href="#products">Products</a></p>
+            
+            <p><a href="#contact">Contact</a></p>
+            
+        </div>
+        
+        <div>
+            
+            <h3>Follow Us</h3>
+            
+            <a href="https://wa.me/234XXXXXXXXXX">WhatsApp</a><br>
+            
+            <a href="https://facebook.com/">Facebook</a><br>
+            
+            <a href="https://instagram.com/">Instagram</a><br>
+            
+            <a href="https://tiktok.com/">TikTok</a>
+            
+        </div>
+        
+    </div>
+    
+    <hr>
+    
+    <p style="text-align:center;padding:20px;">
+        © 2026 MEENAHRABS Delights. All Rights Reserved.
+    </p>
+    
+</footer>
+
+<script src="script.js"></script>
+
+<!-- Customer Reviews -->
+<section id="reviews">
+  <h2>What Our Customers Say</h2>
+
+<div class="card">
+    <h3>⭐⭐⭐⭐⭐</h3>
+    <p>
+        "The cake was fresh and beautiful. I will definitely order again."
+    </p>
+    <strong>- Fatima</strong>
+</div>
+
+<div class="card">
+    <h3>⭐⭐⭐⭐⭐</h3>
+    <p>
+        "The donuts were very soft and delicious."
+    </p>
+    <strong>- Aisha</strong>
+</div>
+
+<div class="card">
+    <h3>⭐⭐⭐⭐⭐</h3>
+    <p>
+        "Excellent customer service and quality products."
+    </p>
+    <strong>- Maryam</strong>
+</div>
+  
+  <input
+    type="text"
+    id="search"
+    placeholder="Search for a product..."
+>
+  <div class="products">
+    
+ <div class="card" data-name="cake" data-price= 10000>
+  <img src="image/cake1.jpg" alt="Cake">
+  <h3>Cakes</h3>
+  <p>Birthday, Wedding and Celebration Cakes.</p>
+   <h4>₦15,000</h4>
+ <button class="cart-btn">Add to Cart</button>
+</div>
+    
+ <div class="card" data-name="cake" data-price= 25000>
+  <img src="image/cake2.jpg" alt="Cake">
+  <h3>Cakes</h3>
+  <p>Birthday, Wedding and Celebration Cakes.</p>
+   <h4>₦30,000</h4>
+ <button class="cart-btn">Add to Cart</button>
+</div>
+
+ <div class="card" data-name="cake" data-price= 30,000>
+  <img src="image/cake3.jpg" alt="Cake">
+  <h3>Cakes</h3>
+  <p>Birthday, Wedding and Celebration Cakes.</p>
+   <h4>₦35,000</h4>
+ <button class="cart-btn">Add to Cart</button>
+</div>
+    
+</div>
+
+<div class="card" data-name="gireba" data-price="3000">
+  <img src="image/gireba1.jpg" alt="Gireba">
+  <h3>Gireba</h3>
+  <p>Crispy and delicious.</p>
+</div>
+  <h4>₦3500</h4>
+  <button class="cart-btn">Add to Cart</button>
+  </div>
+
+<div class="card" data-name="coconut laddu" data-price="3000">
+  <img src="image/coconut laddupha.jpg" alt="Laddu">
+  <h3>Coconut Laddu</h3>
+  <p>Sweet coconut delight.</p>
+    <h4>₦3500</h4>
+  <button class="cart-btn">Add to Cart</button>
+  </div>
+  <div class="card" data-name="alawar Madara" data-price="3000">
+    <img src="image/alawar Madara1.jpg" alt="alawar Madara">
+    <h3>alawar Madara</h3>
+    <p>Sweet alawar Madara delight.</p>
+    <h4>₦3500</h4>
+    <button class="cart-btn">Add to Cart</button>
+</div>
+<div class="card" data-name="donuts" data-price="1500">
+    <img src="image/donut1.jpg" alt="donuts">
+    <h3>donuts</h3>
+    <p>Crispy and delicious.</p>
+</div>
+<h4>₦3500</h4>
+<button class="cart-btn">Add to Cart</button>
+</div>
+<div class="card" data-name="milky ball" data-price="3000">
+    <img src="image/images/milky ball1.jpg" alt="milky ball">
+    <h3>milky ball</h3>
+    <p>Crispy and delicious.</p>
+</div>
+<h4>₦2500</h4>
+<button class="cart-btn">Add to Cart</button>
+</div>
+
+</div>section
+</section>
+
+<!-- Floating WhatsApp Button -->
+<a href="https://wa.me/234 8060703908" class="whatsapp" target="_blank">* 
+  💬
+</a>
+
+<!-- Back To Top Button -->
+<button id="topBtn">↑</button>
+</body>
+</html>
